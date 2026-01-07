@@ -1,5 +1,6 @@
 # AI & API
 groq>=0.11.0
+dotenv
 
 # Voice Processing
 SpeechRecognition>=3.10.0
